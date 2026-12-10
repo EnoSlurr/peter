@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+@font-face {
+    font-family: snowy;
+    src: url(snowy/Snowy.ttf);
+}
+
+#game {
+    position: relative;
+    width: 100vw;
+    max-width: 500px;
+    height: 100vh;
+    overflow: hidden;
+    background-image: url("../img/bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right;
+}
+
+#player {
+    position: absolute;
+    width: 20vw;
+    height: 20vh;
+    bottom: 0.5vh;
+    left: 50%;
+    transform: translateX(-50%);
+    background-image: url('../img/Peter.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.item {
+    position: absolute;
+    width: 8vh;
+    height: 8vh;
+    background-image: url("../img/selfmade-human-snowflake.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.special {
+    position: absolute;
+    width: 5vh;
+    height: 5vh;
+    background-image: url("../img/special-flake.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.evil {
+    position: absolute;
+    width: 10vh;
+    height: 10vh;
+    background-image: url("../img/birdpoo.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#pideon {
+    position: absolute;
+    width: 15vh;
+    height: 15vh;
+    background-image: url("../img/bird.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#mark {
+    position: absolute;
+    bottom: 0%;
+    left: 1%;
+    font-size: 0.5rem;
+    color: rgb(134, 160, 183);
+    font-family: snowy;
+}
+
+#scoreboard {
+    position: absolute;
+    right: 3%;
+    top: 1%;
+    width: 20vw;
+    height: 5vh;
+    border-radius: 1rem;
+    background-color: #23263d;
+    text-align: center;
+    font-size: 2rem;
+    font-family: snowy;
+    padding-top: 2%;
+    color: #e6f7ff;
+}
